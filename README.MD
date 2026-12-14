@@ -1,8 +1,11 @@
-# ⛳ Fairway Finder
+# Fairway Finder: the original plan
 
-Plan your next golf road trip with interactive course discovery, lodging suggestions, and weather forecasts — all in one place.
+A one-page project plan for Fairway Finder, a golf road-trip planner. It lists the features, data models and pages that were planned before the app was built.
 
-Built with the MERN stack and integrated with Google Maps and OpenWeather APIs.
+> **Looking for the app?** It is in [Fairway-Finder](https://github.com/PHTMGatt/Fairway-Finder). This repository is only the plan, in HTML and CSS, so its ticked features are goals and not working code.
 
-### 🔗 Live MVP:
-[Fairway Finder on Render](https://fairway-finder-mvp.onrender.com)
+By Bryen Gatt, May 2025.
+
+## Open it
+
+Open `index.html` in a browser. There is nothing to install.
